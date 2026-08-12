@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#20272a" />
+    <meta
+      name="description"
+      content="A self-contained, browser-based RHEL 10 installation simulator for demos, training, and embeds."
+    />
+    <title>RHEL 10 Installation Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to simulator</a>
+
+    <div class="site-shell" id="site-shell">
+      <header class="topbar" aria-label="Simulator header">
+        <div class="topbar-inner">
+          <a class="brand" href="./" aria-label="Restart RHEL 10 Installation Simulator">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            <span class="brand-copy">
+              <strong>INSTALLER LAB</strong>
+              <small>RHEL 10 SIMULATOR</small>
+            </span>
+          </a>
+
+          <div class="header-actions">
+            <span class="demo-chip"><span class="demo-dot"></span> Browser-only demo</span>
+            <button class="text-button header-reset" type="button" data-action="reset">
+              Start over
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" tabindex="-1" aria-live="polite"></main>
+
+      <footer class="site-footer">
+        <p>
+          Educational simulation only. No operating system is installed and no entered information leaves this browser.
+        </p>
+        <button class="footer-link" type="button" data-action="about">About this demo</button>
+      </footer>
+    </div>
+
+    <dialog class="config-dialog" id="config-dialog" aria-labelledby="dialog-title"></dialog>
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
